@@ -6,6 +6,15 @@
 
 **Live demo: [lumora-rosario.vercel.app](https://lumora-rosario.vercel.app)**. Press "Prova subito, senza account" to open the editor without signing up.
 
+## At a glance
+
+| | |
+| --- | --- |
+| **Stack** | Next.js 16, React 19, TypeScript, PostgreSQL + Prisma, Tailwind CSS |
+| **Highlights** | Visual editor, live audience polls with QR voting, AI assistant, hand-built WebGL 3D objects, PDF export |
+| **Security** | OWASP Top 10 by design: argon2id, TOTP two-factor, hashed session tokens, CSP with nonce, rate limits — see [Security](#security) |
+| **Quality** | 100+ automated tests (Vitest), security tests on real PostgreSQL, CI with lint, typecheck, audit and build, plus CodeQL and Dependabot |
+
 ![Lumora homepage: a solar system where every planet is a feature](docs/screenshots/home.png)
 
 ![The tour through the planets: one world per feature, with a shooting star, meteors, an alien ship and a comet between stops](docs/screenshots/tour.gif)
